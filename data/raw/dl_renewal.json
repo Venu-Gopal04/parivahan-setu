@@ -1,0 +1,40 @@
+{
+  "service_id": "OD-DLR-01",
+  "service_name": "Driving License Renewal",
+  "state": "Odisha",
+  "applicant_type": "individual",
+  "vehicle_type": "any (as per existing license class)",
+  "eligibility": "Applicable to license holders whose license has expired or is nearing expiry. Can be renewed up to 1 year before expiry, or within a 30-day grace period after expiry without late fee. If expired more than 1 year, a driving re-test is required. If expired more than 5 years, renewal is not allowed and a fresh license must be applied for.",
+  "documents_required": [
+    "Original driving license (expired or about to expire)",
+    "Address proof and age proof (e.g. Aadhaar card)",
+    "Form 9 (application for renewal of driving license)",
+    "Form 1 (self-declaration of physical fitness)",
+    "Form 1A (medical certificate) - required if applicant is above 40 years or applying for a transport/commercial vehicle license",
+    "Recent passport-size photographs",
+    "Declaration of parent/guardian if applicant is a minor"
+  ],
+  "application_steps": [
+    "Visit the Parivahan Sarathi portal (sarathi.parivahan.gov.in) and select Odisha as the state, or visit the nearest RTO for offline renewal",
+    "Enter driving license number and date of birth to retrieve existing license records",
+    "Upload scanned copies of required documents, including medical certificate if applicable",
+    "Book an RTO appointment/slot if biometric verification is required",
+    "Pay the applicable renewal fee online or at the RTO counter",
+    "Download the acknowledgment/payment receipt",
+    "Renewed license is verified and dispatched to the registered address via speed post"
+  ],
+  "appointment_preparation": "Carry original driving license and photocopies. Biometric verification appointment (if required) is booked via 'Slot Booking' under 'Appointments' on the Parivahan portal using the application number, date of birth, and captcha.",
+  "estimated_time": "Processing typically takes around 5 working days after document verification; renewed card dispatch via speed post may take longer.",
+  "fee": "Rs. 200 if renewed before expiry or within the 30-day grace period; Rs. 300 if renewed after the grace period; additional late fee of Rs. 1000 per year for renewal beyond 1 year of expiry",
+  "faq": [
+    {"q": "What is the grace period for DL renewal in Odisha?", "a": "30 days from the expiry date, during which you can renew without a late fee."},
+    {"q": "What if my license expired more than a year ago?", "a": "You will need to take a driving re-test to renew it."},
+    {"q": "What if my license expired more than 5 years ago?", "a": "Renewal is not allowed; you must apply for a new driving license instead."},
+    {"q": "How long is a renewed license valid?", "a": "Typically valid for 20 years or until the holder turns 50, whichever comes first (non-transport); 3-5 years for commercial/transport licenses."},
+    {"q": "What if my old license was issued in another state?", "a": "You may need to submit a No Objection Certificate (NOC) from the issuing state."}
+  ],
+  "source": "public web sources (godigit.com, icicilombard.com, tataaig.com, ackodrive.com, bajajfinserv.in, ecozaar.in, itzeazy.in) — cross-referenced, not the official Odisha Transport Department portal directly",
+  "source_date": "2026-08-08",
+  "confidence": "medium-high",
+  "status": "active"
+}

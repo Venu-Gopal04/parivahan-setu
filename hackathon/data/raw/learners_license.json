@@ -1,0 +1,33 @@
+{
+  "service_id": "OD-LL-01",
+  "service_name": "Learner's License",
+  "state": "Odisha",
+  "applicant_type": "individual",
+  "vehicle_type": "two-wheeler / four-wheeler (non-transport)",
+  "eligibility": "Minimum age 18 years for gearless or geared vehicles. Age 16 permitted only for gearless two-wheelers under 50cc, with guardian/parental consent required.",
+  "documents_required": [
+    "Proof of age (birth certificate, 10th marksheet, or PAN card)",
+    "Proof of address (Aadhaar, voter ID, or utility bill)",
+    "Recent passport-size photograph",
+    "Filled Form 2 (application for learner's license)",
+    "Medical certificate (Form 1) if applicant is above 40 years or applying for transport vehicle"
+  ],
+  "application_steps": [
+    "Register and fill application on Parivahan Sewa portal or visit nearest RTO office",
+    "Upload/submit required documents",
+    "Pay the applicable learner's license fee",
+    "Take and pass the online learner's license test (traffic rules and signs)",
+    "Receive the learner's license (valid for 6 months)"
+  ],
+  "appointment_preparation": "Carry original documents plus one photocopy of each. Arrive at least 30 minutes before the scheduled test slot if visiting the RTO in person. No appointment needed if applying and testing fully online via Parivahan Sewa.",
+  "estimated_time": "mock - typically 1-3 working days for online applications",
+  "fee": "mock - approximately Rs. 150-200 (subject to change; verify on official portal)",
+  "faq": [
+    {"q": "How long is a learner's license valid?", "a": "6 months from the date of issue."},
+    {"q": "Can I drive alone with a learner's license?", "a": "No. You must be accompanied by a person holding a valid permanent license for that vehicle class, and the vehicle must display an 'L' sign."}
+  ],
+  "source": "mock/manually curated",
+  "source_date": "2026-08-08",
+  "confidence": "medium",
+  "status": "active"
+}

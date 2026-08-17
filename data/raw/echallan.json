@@ -1,0 +1,32 @@
+{
+  "service_id": "OD-EC-01",
+  "service_name": "e-Challan Understanding",
+  "state": "Odisha",
+  "applicant_type": "individual",
+  "vehicle_type": "any",
+  "eligibility": "Applicable to any vehicle owner/driver who has received a traffic violation notice (e-challan) issued electronically via camera detection or traffic police.",
+  "documents_required": [
+    "Vehicle registration number (to check challan status)",
+    "Driving license number (optional, for license-linked challans)",
+    "Valid ID proof (if contesting or paying in person)"
+  ],
+  "application_steps": [
+    "Check challan status on Parivahan eChallan portal (echallan.parivahan.gov.in) using vehicle number",
+    "Review violation details, fine amount, and evidence (photo/video if available)",
+    "Pay the challan online via the portal, or at designated bank/RTO counters",
+    "If contesting, appear before the Virtual/Traffic Court on the specified date with supporting documents",
+    "Keep payment receipt as proof of compliance"
+  ],
+  "appointment_preparation": "No appointment needed for online payment. For contesting a challan, note the virtual court date mentioned on the notice and prepare any evidence supporting your case.",
+  "estimated_time": "mock - online payment reflects instantly to within 24-48 hours",
+  "fee": "mock - varies by violation type, e.g. no helmet ~Rs. 500-1000, signal jump ~Rs. 1000-5000 (illustrative, verify official fine schedule)",
+  "faq": [
+    {"q": "What if I don't pay the e-challan?", "a": "Unpaid challans can accumulate and may block services like RC transfer or renewal until cleared; repeated non-payment can lead to legal notice."},
+    {"q": "Can I contest an e-challan if I believe it's wrong?", "a": "Yes, via the virtual traffic court process indicated on the challan notice, by submitting your objection with evidence."},
+    {"q": "How do I know if I have any pending challans?", "a": "Check anytime at echallan.parivahan.gov.in using your vehicle registration number or challan number."}
+  ],
+  "source": "mock/manually curated",
+  "source_date": "2026-08-08",
+  "confidence": "medium",
+  "status": "active"
+}

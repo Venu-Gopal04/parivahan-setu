@@ -1,0 +1,35 @@
+{
+  "service_id": "OD-VR-01",
+  "service_name": "New Vehicle Registration",
+  "state": "Odisha",
+  "applicant_type": "individual",
+  "vehicle_type": "two-wheeler / four-wheeler (non-transport)",
+  "eligibility": "Required for all new vehicles purchased, to be registered within Odisha within 7 days of delivery/temporary registration expiry.",
+  "documents_required": [
+    "Sale certificate (Form 21) from dealer",
+    "Temporary registration certificate",
+    "Valid insurance certificate",
+    "PUC certificate",
+    "ID and address proof of owner",
+    "Roadworthiness certificate (Form 22) from manufacturer",
+    "PAN card or Form 60 (for tax purposes)"
+  ],
+  "application_steps": [
+    "Dealer typically initiates registration application on buyer's behalf via Parivahan Sewa",
+    "Submit/verify all required documents",
+    "Pay registration fee and applicable road tax",
+    "Vehicle inspection (if required)",
+    "Receive permanent Registration Certificate (RC) and number plate allotment"
+  ],
+  "appointment_preparation": "Most steps are handled by the dealer, but the buyer should keep copies of all documents and verify details on the RC once issued.",
+  "estimated_time": "mock - typically 7-15 working days",
+  "fee": "mock - varies significantly by vehicle type and road tax slab; verify on official portal",
+  "faq": [
+    {"q": "What happens if I don't register within 7 days?", "a": "Penalties may apply, and driving with only a temporary registration beyond its validity is not permitted."},
+    {"q": "Can I choose my own registration number?", "a": "Yes, through a fancy/choice number auction process, for an additional fee."}
+  ],
+  "source": "mock/manually curated",
+  "source_date": "2026-08-08",
+  "confidence": "medium",
+  "status": "active"
+}
