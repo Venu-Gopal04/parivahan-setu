@@ -65,7 +65,7 @@ def chat(req: ChatRequest):
     metadatas = results.get("metadatas", [[]])[0]
     distances = results.get("distances", [[]])[0]
 
-    RELEVANCE_THRESHOLD = 1.5  # lower distance = more similar; tune if needed
+    RELEVANCE_THRESHOLD = 1.25  # lower distance = more similar; tune if needed
     is_relevant = docs and distances and distances[0] < RELEVANCE_THRESHOLD
 
     if not is_relevant:
